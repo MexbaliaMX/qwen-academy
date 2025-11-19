@@ -1,4 +1,4 @@
-# Workshop 1: Codex Foundations & AI Pair Programming
+# Workshop 1: Qwen Foundations & AI Pair Programming
 
 ## 🎯 Learning Objectives
 By the end of this workshop, you will be able to:
@@ -13,12 +13,12 @@ Before starting this workshop, you should:
 - Have basic proficiency in Python programming
 - Be familiar with a code editor or IDE (VS Code, PyCharm, etc.)
 - Understand fundamental software development concepts
-- Have access to an AI coding assistant (GitHub Copilot, Amazon CodeWhisperer, or similar)
+- Have access to an AI coding assistant (preferably Qwen-based tools, or alternatives like GitHub Copilot, Amazon CodeWhisperer)
 
 ## 🛠️ Tools & Resources Required
 - Python 3.8+ installed on your system
-- Code editor with AI assistant extension (e.g., VS Code with GitHub Copilot)
-- GitHub account for accessing Copilot (if using GitHub Copilot)
+- Code editor with AI assistant extension (e.g., VS Code with Qwen-based AI assistant)
+- Access to Qwen-based AI tools or similar coding assistants
 - Basic understanding of command-line interface
 - An existing simple Python project or sample codebase to work with
 
@@ -31,13 +31,13 @@ Before starting this workshop, you should:
 ## 📚 Background Information
 
 ### What is AI-Assisted Code Generation?
-AI-assisted code generation refers to the use of machine learning models to help developers write code. These models, trained on vast amounts of open-source code, can suggest completions, generate entire functions, and even help debug code. The most well-known examples include GitHub Copilot, Amazon CodeWhisperer, and Google's Duet AI.
+AI-assisted code generation refers to the use of machine learning models to help developers write code. These models, trained on vast amounts of open-source code, can suggest completions, generate entire functions, and even help debug code. The most well-known examples include Qwen Code and other advanced language models.
 
 ### Understanding AI Pair Programming
 AI pair programming extends the traditional concept of pair programming where two humans work together. In AI pair programming, a human developer works alongside an AI assistant. The AI provides suggestions, completes code blocks, suggests refactoring, and helps find bugs while the human developer makes the final decisions about implementation.
 
-### The Codex Foundation
-Codex, the underlying model for many AI coding assistants, is based on the GPT architecture but specifically trained on code data. It understands not just natural language but also the structure, syntax, and patterns of various programming languages.
+### The Qwen Foundation
+Qwen, the underlying model for many AI coding assistants, is an advanced language model specifically designed for understanding and generating code. It understands not just natural language but also the structure, syntax, and patterns of various programming languages.
 
 ## 🚀 Workshop Activities
 

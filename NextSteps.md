@@ -64,7 +64,7 @@ Document how others can contribute to the project, including coding standards an
 
 ## ✅ 16. Create Workshop Content - Track 1 (AI-Native SE)
 Develop complete content for all 6 workshops in the AI track:
-- Workshop 1: Codex Foundations & AI Pair Programming
+- Workshop 1: Qwen Foundations & AI Pair Programming
 - Workshop 2: Intelligent Testing (TDD/BDD/MDD)
 - Workshop 3: Automated Remediation & Technical Debt Intelligence
 - Workshop 4: Observability-Driven Development

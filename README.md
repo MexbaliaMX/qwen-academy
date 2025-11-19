@@ -27,7 +27,7 @@ Created by engineers who believe:
 ## 📚 Full Curriculum (32 Workshops)
 
 ### 🔹 Track 1: AI-Native Software Engineering
-1. [Codex Foundations & AI Pair Programming](workshop-01-codex-foundations.md)
+1. [Qwen Foundations & AI Pair Programming](workshop-01-qwen-foundations.md)
 2. [Intelligent Testing (TDD/BDD/MDD)](workshop-02-intelligent-testing.md)
 3. [Automated Remediation & Technical Debt Intelligence](workshop-03-automated-remediation.md)
 4. [Observability-Driven Development](workshop-04-observability-driven.md)

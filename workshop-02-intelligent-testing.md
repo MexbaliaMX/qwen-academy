@@ -11,7 +11,7 @@ By the end of this workshop, you will be able to:
 
 ## 📋 Prerequisites
 Before starting this workshop, you should:
-- Complete Workshop 1: Codex Foundations & AI Pair Programming
+- Complete Workshop 1: Qwen Foundations & AI Pair Programming
 - Have solid understanding of Python testing frameworks (unittest, pytest)
 - Basic knowledge of software development lifecycle
 - Familiarity with version control systems (Git)

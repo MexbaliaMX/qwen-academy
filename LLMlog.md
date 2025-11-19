@@ -12,7 +12,7 @@ This session was dedicated to creating the complete Qwen Academy curriculum, whi
 ## Tracks and Workshops Created
 
 ### Track 1: AI-Native Software Engineering (6 workshops)
-1. Codex Foundations & AI Pair Programming
+1. Qwen Foundations & AI Pair Programming
 2. Intelligent Testing (TDD/BDD/MDD)
 3. Automated Remediation & Technical Debt Intelligence
 4. Observability-Driven Development

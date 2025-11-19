@@ -45,7 +45,7 @@ The Qwen Academy certification system is designed to:
 
 #### Associate: AI Foundations Specialist
 **Requirements**:
-- Complete Workshops 1-3 (Codex Foundations, Intelligent Testing, Automated Remediation)
+- Complete Workshops 1-3 (Qwen Foundations, Intelligent Testing, Automated Remediation)
 - Pass basic AI concepts assessment (80% minimum)
 - Complete simple AI implementation project
 - Demonstrate understanding of ethical AI practices

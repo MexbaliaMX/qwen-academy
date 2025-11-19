@@ -5,7 +5,7 @@ This file serves as a comprehensive index and summary of all documentation creat
 ## Workshop Content (All 32 Workshops)
 
 ### Track 1: AI-Native Software Engineering
-- [workshop-01-codex-foundations.md](workshop-01-codex-foundations.md) - Codex Foundations & AI Pair Programming
+- [workshop-01-qwen-foundations.md](workshop-01-qwen-foundations.md) - Qwen Foundations & AI Pair Programming
 - [workshop-02-intelligent-testing.md](workshop-02-intelligent-testing.md) - Intelligent Testing (TDD/BDD/MDD)
 - [workshop-03-automated-remediation.md](workshop-03-automated-remediation.md) - Automated Remediation & Technical Debt Intelligence
 - [workshop-04-observability-driven.md](workshop-04-observability-driven.md) - Observability-Driven Development

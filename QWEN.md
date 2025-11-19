@@ -5,7 +5,7 @@ This file serves as an entry point to the Qwen Academy curriculum. For complete 
 ## 📚 Full Curriculum (32 Workshops)
 
 ### 🔹 Track 1: AI-Native Software Engineering
-1. Codex Foundations & AI Pair Programming
+1. Qwen Foundations & AI Pair Programming
 2. Intelligent Testing (TDD/BDD/MDD)
 3. Automated Remediation & Technical Debt Intelligence
 4. Observability-Driven Development

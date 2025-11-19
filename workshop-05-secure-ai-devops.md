@@ -11,7 +11,7 @@ By the end of this workshop, you will be able to:
 
 ## 📋 Prerequisites
 Before starting this workshop, you should:
-- Complete Workshop 1: Codex Foundations & AI Pair Programming
+- Complete Workshop 1: Qwen Foundations & AI Pair Programming
 - Understanding of DevOps concepts and CI/CD pipelines
 - Basic knowledge of containerization (Docker) and orchestration (Kubernetes)
 - Familiarity with security concepts (authentication, authorization, encryption)

@@ -11,7 +11,7 @@ By the end of this workshop, you will be able to:
 
 ## 📋 Prerequisites
 Before starting this workshop, you should:
-- Complete Workshop 1: Codex Foundations & AI Pair Programming
+- Complete Workshop 1: Qwen Foundations & AI Pair Programming
 - Understanding of basic application development and deployment
 - Knowledge of monitoring concepts (metrics, logs, traces)
 - Experience with at least one programming language

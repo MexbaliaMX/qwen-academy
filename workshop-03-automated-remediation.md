@@ -11,7 +11,7 @@ By the end of this workshop, you will be able to:
 
 ## 📋 Prerequisites
 Before starting this workshop, you should:
-- Complete Workshop 1: Codex Foundations & AI Pair Programming
+- Complete Workshop 1: Qwen Foundations & AI Pair Programming
 - Complete Workshop 2: Intelligent Testing (TDD/BDD/MDD)
 - Have experience with code analysis tools (SonarQube, CodeClimate, etc.)
 - Understanding of software quality metrics and debt measurement

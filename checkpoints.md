@@ -14,9 +14,9 @@ Checkpoints are strategically placed to:
 
 ## Track 1: AI-Native Software Engineering
 
-### Workshop 1: Codex Foundations & AI Pair Programming
+### Workshop 1: Qwen Foundations & AI Pair Programming
 **Checkpoint Trigger**: Completion of first exercise
-**Assessment Focus**: 
+**Assessment Focus**:
 - Basic understanding of AI code generation concepts
 - Ability to use AI pair programming tools effectively
 - Ethical considerations in AI-assisted development
