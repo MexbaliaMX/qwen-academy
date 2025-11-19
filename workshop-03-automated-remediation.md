@@ -20,7 +20,7 @@ Before starting this workshop, you should:
 
 ## 🛠️ Tools & Resources Required
 - Python 3.8+ with code analysis libraries
-- AI-assisted development environment (GitHub Copilot, etc.)
+- Qwen-based AI-assisted development environment
 - Static analysis tools (SonarQube, Bandit, Pylint, etc.)
 - A codebase with technical debt to analyze (sample provided or bring your own)
 - Git version control system

@@ -19,7 +19,7 @@ Before starting this workshop, you should:
 
 ## 🛠️ Tools & Resources Required
 - Python 3.8+ with testing libraries (pytest, unittest)
-- Code editor with AI assistant (GitHub Copilot, Amazon CodeWhisperer, etc.)
+- Code editor with Qwen-based AI assistant
 - A sample application to test during the workshop
 - Basic knowledge of Gherkin syntax (for BDD)
 - Access to a model-driven development tool (optional but recommended)

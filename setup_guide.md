@@ -32,7 +32,7 @@ This guide will help you set up your development environment to participate in t
    pip install jupyter notebook pandas numpy matplotlib
    ```
 
-4. Set up AI coding assistant (GitHub Copilot, CodeWhisperer, etc.)
+4. Set up Qwen-based AI coding assistant
 
 ### Cloud & Reliability Engineering Track
 1. Set up cloud platform account

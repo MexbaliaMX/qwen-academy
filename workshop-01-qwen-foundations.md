@@ -13,7 +13,7 @@ Before starting this workshop, you should:
 - Have basic proficiency in Python programming
 - Be familiar with a code editor or IDE (VS Code, PyCharm, etc.)
 - Understand fundamental software development concepts
-- Have access to an AI coding assistant (preferably Qwen-based tools, or alternatives like GitHub Copilot, Amazon CodeWhisperer)
+- Have access to an AI coding assistant (Qwen-based tools)
 
 ## 🛠️ Tools & Resources Required
 - Python 3.8+ installed on your system
